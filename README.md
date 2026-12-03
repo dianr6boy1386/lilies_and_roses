@@ -39,7 +39,7 @@ That's it — no server or installation required.
 
 ```bash
 git clone https://github.com/dianr6boy1386/lilies_and_roses.git
-cd <your-repo>
+cd lilies_and_roses
 # then just open the file in your browser
 ```
 
